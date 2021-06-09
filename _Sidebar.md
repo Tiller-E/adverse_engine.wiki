@@ -4,7 +4,7 @@
 * [Getting Started](Getting-Started)
 # Variants
 ## JavaScript Variant
-* [About](JavaScript-Variant/About)
+* [About](JavaScript-Variant)
 
 Versions
-* [v0.0.0](JavaScript-Variant/v0.0.0)
+* [v0.0.0](JavaScript-Variant-v0.0.0)
