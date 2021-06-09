@@ -2,4 +2,4 @@ The JavaScript Variant of the Adverse Engine is programmed in JavaScript and use
 
 Please select which version of the Adverse Engine JavaScript variant you want to use.
 
-* [v0.0.0](JavaScript-Variant/v0.0.0)
+* [v0.0.0](JavaScript-Variant-v0.0.0)
