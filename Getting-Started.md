@@ -1,4 +1,4 @@
 To get started learning and using the Adverse Engine, please select which variant and version you would like to use.
 
 Which variant of the Adverse Engine are you using?
-* [JavaScript](JavaScript-Variant)
+* [JavaScript](JavaScript-Variant/About)
